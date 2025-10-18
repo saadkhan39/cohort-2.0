@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.6fr 1.5fr 150px 350px;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: "top top-center top-center top-right"
+                           "top center center-right center-right"
+                           "bottom-left bottom bottom bottom";
+
+    gap: 30px;
+    padding: 30px;
+    background-color: #202020;
+}
+.top{
+    border-radius: 20px;
+    grid-area: top;
+   background-image: url(https://images.unsplash.com/photo-1534146789009-76ed5060ec70?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=409);
+   background-position: center;
+   background-size: cover;
+}
+.top-center{
+    background-color: red;
+    background-image: url(https://i.ebayimg.com/images/g/vZ4AAOSwPylf0LgG/s-l400.png);
+    background-size: cover;
+     border-radius: 20px;
+     grid-area: top-center;
+
+}
+.top-right{
+    background-color: red;
+     border-radius: 20px;
+     grid-area: top-right;
+     background-image: url(https://rukminim2.flixcart.com/image/480/480/kpr8k280/safety-helmet/x/i/6/free-1-full-glass-face-shield-protective-face-shield-full-cover-original-imag3x7zk7vxyggw.jpeg?q=90);
+     background-size: cover;
+     background-position: top;
+}
+.center{
+    background-color: red;
+     border-radius: 20px;
+     grid-area: center;
+     background-image: url(https://plus.unsplash.com/premium_photo-1713184149461-69b0abeb3daa?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870);
+     background-size: cover;
+     background-position: center;
+}
+.center-right{
+    background-color: red;
+     border-radius: 20px;
+     grid-area: center-right;
+     background-image: url(https://plus.unsplash.com/premium_photo-1684274186178-374eb78bd090?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870);
+     background-size: cover;
+     background-position: center;
+}
+.bottom-left{
+    background-color: red;
+     border-radius: 20px;
+     grid-area: bottom-left;
+     background-image: url(https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/40/11/4740117b-b399-2ae7-5960-e28c1eef9dc5/0x0ss-13.png/300x0w.jpg);
+     background-size: cover;
+     background-position: center;
+}
+.bottom{
+    background-color: red; 
+    border-radius: 20px;
+    grid-area: bottom;
+  background-size: cover;
+  background-image: url(https://images.unsplash.com/photo-1593341476900-a1cfedc5c489?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=715);
+  background-position: center;
+}

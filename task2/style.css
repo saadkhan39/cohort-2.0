@@ -1,0 +1,48 @@
+@font-face {
+    font-family: death;
+    src: url(../Zombies\ Brainless.ttf);
+}
+@font-face {
+    font-family: course;
+    src: url(../Concourse\ Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    background-image: url(https://www.techbox.sk/wp-content/uploads/2025/07/broken-down-car.jpg);
+    background-size: cover;
+    background-position: center;
+        text-align: center;
+
+}
+h1{
+    font-size: 3.5vw;
+    font-family: death;
+    color: white;
+    padding-top: 2vw;
+    font-weight: 100;
+}
+button{
+    padding: 1vw 1.5vw;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 1.6vw;
+    color: white;
+    margin-top: 1vw;
+    font-family: course;
+}
+button:hover{
+    transform: scale(0.95);
+     backdrop-filter: blur(6px) brightness(1.2)    
+}
+    

@@ -1,0 +1,197 @@
+@font-face {
+    font-family: rounded;
+    src:url(../Rondured\ Regular.otf)
+}
+@font-face {
+    font-family: course ;
+    src:url(../Concourse\ Regular.ttf);
+}
+@font-face {
+    font-family: rounded1 ;
+    src: url(../Rondured\ Regular.ttf);
+}
+@font-face {
+    font-family: gilroy;
+    src: url(../gilroy.woff);
+}
+@font-face {
+    font-family: gilroy1;
+    src: url(..//gilroy\ \(1\).woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.header{
+    height: 200px;
+    width: 100%;
+    background-color: #6384A3;
+    color: #F4EADE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.header h1{
+    font-family: course;
+    font-weight: 500;
+    font-size: 5vw;
+    text-transform: uppercase;
+}
+.header h4{
+    font-family: gilroy1 ;
+    font-weight: 600;
+    font-size: 1vw;
+     
+}
+.about{
+    height: 300px;
+    width: 100%;
+    color: #324C6F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.about h2{
+    font-size: 4vw;
+    font-family: course;
+    font-weight: 400;
+}
+.about p{
+    font-size: 1.2vw;
+    font-family: gilroy1;
+    text-align: center;
+    width: 60%;
+    font-weight: 600;
+}
+.education{
+     height: 300px;
+    width: 80%;
+    background-color:#74f59f;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 2vw 10vw;
+}
+.education h2{
+    font-size: 4vw;
+    font-family: course;
+        font-weight: 400;
+
+}
+.education h4{
+    font-size: 1.2vw;
+    font-family: gilroy1;
+    text-align: center;
+    background-color: #F4EADE;
+    color: #324C6F;
+    width: 60%;
+    font-weight: 600;
+    margin-top: 1vw;
+    padding: 1vw;
+}
+.skills{
+     height: 450px;
+    width: 80%;
+    background-color:#838de6;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 2vw 10vw;
+}
+.skills h2{
+    font-size: 4vw;
+    font-family: course;
+        font-weight: 400;
+
+}
+.skills h4{
+    font-size: 1.2vw;
+    font-family: gilroy1;
+    text-align: center;
+    background-color: #F4EADE;
+    color: #324C6F;
+    width: 60%;
+    font-weight: 600;
+    margin-top:1vw;
+    padding: 1vw;
+}
+.projects{
+     height: 400px;
+    width: 80%;
+    background-color:#bef88e;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 2vw 10vw;
+}
+.projects h2{
+    font-size: 4vw;
+    font-family: course;
+        font-weight: 400;
+
+}
+.projects h4{
+    font-size: 1.2vw;
+    font-family: gilroy1;
+    text-align: center;
+    background-color: #F4EADE;
+    color: #324C6F;
+    width: 60%;
+    font-weight: 600;
+    margin-top: 1vw;
+    padding: 1vw;
+}
+.contact{
+     height: 300px;
+    width: 80%;
+    background-color:#f88bea;
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 2vw 10vw;
+}
+.contact h2{
+    font-size: 4vw;
+    font-family: course;
+        font-weight: 400;
+
+}
+.contact h4{
+    font-size: 1.2vw;
+    font-family: gilroy1;
+    text-align: center;
+    background-color: #F4EADE;
+    color: #304d72;
+    width: 60%;
+    font-weight: 600;
+    margin-top: 1vw;
+    padding: 1vw;
+}
+.footer{
+    height: 80px;
+    width: 100%;
+    background-color: #6384A3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer h4{
+    font-size: 1vw;
+    color: #F4EADE;
+    font-family: gilroy;
+}
