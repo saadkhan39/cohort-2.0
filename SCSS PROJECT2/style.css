@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(rgb(252, 166, 6), rgb(155, 155, 38), rgb(247, 21, 21));
+}
+main section {
+  height: 90%;
+  flex-grow: 1;
+  gap: 10px;
+  border-radius: 150px;
+  background-size: cover;
+  background-position: center;
+  transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+}
+main section:hover {
+  flex-grow: 2;
+}
+main section:nth-child(1) {
+  background-image: url(GOKU\ WALL.jpg);
+}
+main section:nth-child(2) {
+  background-image: url(download\ \(1\).jpg);
+}
+main section:nth-child(3) {
+  background-image: url(Free\ Download\ _\ Rengoku\ Demon\ Slayer\ Phone\ Wallpaper\ 4K.jpg);
+}
+main section:nth-child(4) {
+  background-image: url(Tanjiro\ Kamado.jpg);
+}
+main section:nth-child(5) {
+  background-image: url(download\ \(2\).jpg);
+}
+main section:nth-child(6) {
+  background-image: url(download\ \(3\).jpg);
+}
+main section:nth-child(7) {
+  background-image: url(download\ \(4\).jpg);
+}/*# sourceMappingURL=style.css.map */
